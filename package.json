@@ -22,8 +22,9 @@
     "ps-tree"
   ],
   "license": "MIT",
-  "author": "ckgiri",
-  "homepage": "https://github.com/ckgiri/endtree#readme",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "funding": "https://github.com/ckgiri/endtree?sponsor=1",
+  "homepage": "https://github.com/ckgiri/endtree",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ckgiri/endtree.git"
