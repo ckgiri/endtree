@@ -1,6 +1,6 @@
 {
   "name": "endtree",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Kill a process and all its descendants on Linux, macOS and Windows. Promise API, waits for exit, escalates to SIGKILL, no shell strings. A safer tree-kill. Zero dependencies.",
   "keywords": [
     "kill",
